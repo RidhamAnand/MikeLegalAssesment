@@ -16,3 +16,4 @@ async def lifespan(app: FastAPI):
     print("Stopping Application")
 
 app = FastAPI(lifespan=lifespan)
+
